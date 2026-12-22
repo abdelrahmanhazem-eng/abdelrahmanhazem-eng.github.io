@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdelrahman Hazem | Mechatronics engineering portfolio</title>
+<meta name="description" content="Portfolio of Abdelrahman Hazem, mechatronics engineering student at the University of Lancashire. Projects in mechanical design, electronics, control and embedded systems.">
+<meta property="og:title" content="Abdelrahman Hazem | Mechatronics engineering portfolio">
+<meta property="og:description" content="Projects in mechanical design, electronics, control and embedded systems.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191b1d);--ink:light-dark(#17191b,#f3f3f1);--soft:light-dark(#54585c,#b4b8bb);--line:light-dark(#d5d7d8,#3b3f42);--plate:light-dark(#eceded,#25282b);--hot:#ff6426;--coal:#1d2023;--part:light-dark(#fff,#d9dcdd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,4.2vw,52px)}h2{font-size:clamp(32px,4vw,44px)}h3{font-size:clamp(26px,3vw,34px)}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+
+.hero{background:var(--hot);color:#17191b;overflow:clip;padding:0 max(5vw,16px)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-top:12px;position:relative;z-index:1}
+nav div{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+.stage{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end;gap:24px}
+.say{position:relative;z-index:1;display:grid;gap:20px;align-self:center;padding:16px 0 104px}
+.say p{font-size:19px;font-weight:500;max-width:38ch}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font:600 17px Barlow,sans-serif;text-decoration:none;background:var(--coal);color:#fff;border:2px solid var(--coal);border-radius:4px;cursor:pointer}
+.btn.alt{background:none;color:#17191b}
+.btn:hover{background:#fff;color:#17191b}
+#arm{display:block;width:100%;overflow:visible;touch-action:pan-y;cursor:crosshair}
+#arm text{font:600 19px Barlow,sans-serif;fill:#17191b}
+
+#jobs{display:grid;gap:clamp(56px,8vw,112px);margin-top:clamp(32px,4vw,52px)}
+.pics{margin:0;display:flex;gap:10px}
+.pics img{display:block;width:100%;height:auto;border-radius:4px}
+.job{display:grid;gap:22px clamp(28px,5vw,72px);align-items:center}
+.side{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.flip{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}.flip .pics{order:2}
+.full .txt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px clamp(28px,5vw,72px);align-items:start}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+.job.pair{align-content:start;align-items:start}.pair .pics{width:100%;aspect-ratio:2/1}.pair .pics img{height:100%;object-fit:cover}
+.body{display:grid;gap:14px}.job:not(.full) h3{margin-bottom:14px}
+.with{color:var(--soft)}.with b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin:18px 0 0;padding:0}
+.full .facts{margin-top:18px}.side .facts,.flip .facts{margin:0 0 18px}
+.facts div{display:grid}.facts strong{font:700 40px/1 "Barlow Semi Condensed",Barlow,sans-serif}.facts span{color:var(--soft)}
+.kit{background:var(--coal);color:#fff}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:40px}
+.four svg{width:72px;height:72px;display:block;margin-bottom:18px}
+.four h3{font-size:25px;margin-bottom:8px}.four p{color:#c9cdd0}
+
+.me{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+.me h2{margin-bottom:20px}.me p+p{margin-top:14px}
+ol{list-style:none;margin:0;padding:0}li{padding:18px 0;border-top:1px solid var(--line)}li b{display:block;font-size:20px;font-weight:600}li span{color:var(--soft)}
+
+footer{background:var(--hot);color:#17191b}
+.in-logo{display:block;width:48px;height:48px;color:#1d2023}.in-logo svg{display:block;width:100%;height:100%;fill:currentColor}.in-logo:hover{color:#fff}
+footer .in{display:grid;gap:22px}footer .mail{font-size:clamp(21px,3vw,30px);font-weight:600;overflow-wrap:anywhere}
+@media(max-width:860px){
+.stage,.side,.flip,.full .txt,.me{grid-template-columns:minmax(0,1fr)}
+.flip .pics{order:0}.flip .pics{max-width:440px}
+.say{padding:20px 0 0}.stage{gap:0}#arm{max-width:600px;margin:auto}
+.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+@media(max-width:620px){.two{grid-template-columns:minmax(0,1fr);gap:56px}}
+@media(max-width:520px){.full .pics{flex-direction:column}.full .pics div{flex:none!important}#arm text{font-size:28px}.four{gap:28px 20px}nav div{gap:0 18px}}
+@media(max-width:400px){.four{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<nav aria-label="Main"><a href="#top" id="top">Abdelrahman Hazem</a><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<div class="stage">
+<div class="say">
+<h1>Abdelrahman Hazem builds machines that sense, decide and move</h1>
+<p>Third-year mechatronics engineering student at the University of Lancashire, working from CAD and fabrication to circuits and firmware. Move the arm, then see the projects.</p>
+<div class="go"><a class="btn" href="#projects">See projects</a><a class="btn alt" href="https://drive.google.com/uc?export=download&amp;id=1CeLqhlp4V-0HEv2-QAsHAmcfivEslaD1">Download resume (PDF)</a></div>
+</div>
+<svg id="arm" viewBox="0 0 720 620" role="img" aria-label="Robot arm that follows your pointer, showing its shoulder and elbow angles">
+<circle cx="540" cy="390" r="435" fill="#ff8147"/><circle cx="540" cy="390" r="270" fill="#ff986a"/>
+<rect x="-3000" y="560" width="7000" height="200" fill="#1d2023"/>
+<!-- bench and parts -->
+<path d="M40 500H330V518H40z" fill="#f4f4f2"/><path d="M40 518H330V530H40z" fill="#b9bdbf"/><path d="M62 530H84V560H62zM286 530H308V560H286z" fill="#1d2023"/>
+<path d="M66 452h48v48H66z" fill="#1d2023"/><path d="M66 452h48v9H66z" fill="#565b60"/><path d="M126 468h32v32h-32z" fill="#f4f4f2"/><path d="M147 468h11v32h-11z" fill="#b9bdbf"/>
+<!-- pedestal -->
+<path d="M444 560l22-26H614l22 26z" fill="#3a3f43"/><path d="M486 534l14-144h80l14 144z" fill="#f4f4f2"/><path d="M552 390h28l14 144h-34z" fill="#b9bdbf"/>
+<g id="j1"><path d="M0-44L230-30V30L0 44z" fill="#fff"/><path d="M0 14L230 8V30L0 44z" fill="#c3c7c9"/><path d="M58-20L176-14V-2L58-4z" fill="#1d2023"/>
+<g id="j2"><path d="M0-30L200-17V17L0 30z" fill="#fff"/><path d="M0 9L200 5V17L0 30z" fill="#c3c7c9"/>
+<g id="j3"><path d="M-13 0H13V44H-13z" fill="#3a3f43"/><path d="M-40 42H40V58H-40z" fill="#1d2023"/><path d="M-40 58h13v44h-13zM27 58h13v44H27z" fill="#1d2023"/><g transform="translate(0 86)"><path id="cog" fill="#f4f4f2"/><circle r="8" fill="#ff6426"/></g><circle r="22" fill="#1d2023"/><circle r="9" fill="#ff6426"/></g>
+<circle r="36" fill="#1d2023"/><circle r="17" fill="#ff6426"/></g>
+<circle r="52" fill="#1d2023"/><circle r="26" fill="#ff6426"/></g>
+<text id="t1" x="718" y="322" text-anchor="end"></text><text id="t2"></text>
+</svg>
+</div></div></header>
+
+<main>
+<section class="band" id="projects"><div class="in">
+<h2>Projects</h2>
+<div id="jobs"></div>
+</div></section>
+
+<section class="band kit" id="skills"><div class="in">
+<h2>Skills</h2>
+<div class="four">
+<div><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M8 50h56v12H8z" fill="#fff"/><path d="M26 10h20v40H26z" fill="#c3c7c9"/><path d="M18 10h36v10H18z" fill="#ff6426"/></svg><h3>Mechanical</h3><p>SolidWorks and AutoCAD, technical drawings, sheet metal and surface design, FEA and topology optimisation in ANSYS, 3D printing, design for manufacturing.</p></div>
+<div><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M4 22h64v5H4zM4 34h64v5H4zM4 46h64v5H4z" fill="#c3c7c9"/><path d="M16 12h40v48H16z" fill="#fff"/><circle cx="26" cy="22" r="5" fill="#ff6426"/></svg><h3>Electronics</h3><p>CMOS logic design, circuit design and prototyping, sensor interfacing and calibration, servo and stepper motors, Proteus and Fritzing.</p></div>
+<div><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M6 60V10M6 60h62" stroke="#c3c7c9" stroke-width="5" fill="none"/><path d="M6 60C18 60 18 14 30 14s10 18 20 18 8-6 18-6" stroke="#ff6426" stroke-width="6" fill="none"/></svg><h3>Control</h3><p>PLC, DCS and SCADA operation, Triconex safety PLCs in Tristation, finite state machines, time-based feedforward control, PWM, suspension kinematics in Vsusp and OptimumKinematics, MATLAB calculations.</p></div>
+<div><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M4 10h64v52H4z" fill="#fff"/><path d="M4 10h64v11H4z" fill="#ff6426"/><path d="M14 31l9 8-9 8M30 48h16" stroke="#1d2023" stroke-width="5" fill="none"/></svg><h3>Software</h3><p>Embedded C on STM32 with CubeMX and CubeIDE, Arduino programming, timers and interrupts, debugging on hardware.</p></div>
+</div></div></section>
+
+<section class="band" id="about"><div class="in me">
+<div><h2>About</h2><p>I work on both sides of mechatronics: the parts that carry the load and the electronics that control them. I like taking a system the whole way, from first concept and calculations to something built, wired and tested.</p><p>Internships and placements include Schneider Electric, Baker Hughes, Khalda Petroleum and DATALOG. I am a Certified SolidWorks Associate (CSWA).</p></div>
+<ol>
+<li><b>BEng Mechatronics Engineering, University of Lancashire</b><span>Third year. Current grade: First-Class Honours.</span></li>
+<li><b>UCLanEG Formula Student</b><span>Workflow manager for a team of more than 25, and suspension team leader.</span></li>
+<li><b>Additive Manufacturing Club</b><span>President, organising 3D printing workshops and group projects.</span></li>
+</ol></div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in">
+<h2>Contact</h2>
+<p>Email me or message me on LinkedIn about internships and engineering roles.</p>
+<a class="mail" href="mailto:abdelrahmanhazem08@gmail.com">abdelrahmanhazem08@gmail.com</a>
+
+
+<div class="go"><a class="in-logo" href="https://www.linkedin.com/in/abdelrahman-hazem-abb40331b/" aria-label="Abdelrahman Hazem on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1CeLqhlp4V-0HEv2-QAsHAmcfivEslaD1">Download resume (PDF)</a></div>
+</div></footer>
+
+<script>
+{
+/* PROJECTS: edit this list. pics are [file, width, height, description].
+   look: full = large pictures above the text, side / flip = picture beside it, pair = two half-width projects. */
+const jobs=[
+{look:"full",title:"Vending machine control system",
+ pics:[["img/vending-prototype.jpg",880,1040,"Clear acrylic vending machine with a keypad, a screen reading Enter ID, and snacks in 3D-printed coils"],["img/vending-cad.jpg",780,615,"SolidWorks model of the vending machine cabinet"]],
+ facts:[["12","product slots"],["3 mm","laser-cut acrylic"]],
+ text:["Customers enter an ID, choose one or two items, and the machine checks stock and balance before it dispenses. I designed the control system twice: first as pure digital logic simulated in Proteus, then as a working prototype run by an STM32F407.","Infrared sensors confirm that an item has dropped, and a limit switch watches the gate. Timer interrupts catch jams and gate faults. Two servo-driven, 3D-printed coils dispense real products, and LEDs stand in for the other ten slots.","In testing it handled single and double purchases, rejected a purchase with too little balance, and stopped on both a gate fault and a missing item."],
+ tools:"STM32F407, embedded C, CubeMX, CubeIDE, Proteus, SolidWorks, laser cutting, 3D printing"},
+{look:"full",title:"Formula Student suspension",
+ pics:[["img/suspension-render.webp",1170,761,"SolidWorks Visualize render of the complete car with black bodywork and a shark mouth on the nose"],["img/suspension-front.jpg",816,752,"Front corner of the race car model showing the frame, blue dampers and wheels"],["img/suspension-face.jpg",816,690,"Front view of the race car model with the suspension on both sides"]],
+ text:["As suspension team leader, I designed and optimised a double wishbone suspension for our Formula Student car, working on handling, camber control, steering response and stability.","The calculations were done in MATLAB, and the geometry and kinematics in Vsusp and OptimumKinematics. I modelled the components in SolidWorks, then used FEA and topology optimisation in ANSYS to keep them durable, light and possible to make.","The first picture shows the complete car, rendered in SolidWorks Visualize."],
+ tools:"MATLAB, Vsusp, OptimumKinematics, SolidWorks, ANSYS"},
+{look:"side",title:"Underwater remotely operated vehicle",
+ pics:[["img/rov.jpg",1110,810,"SolidWorks model of the underwater vehicle with its frame, thruster housings and gripper"]],
+ text:["As part of the mechanical team for the MATE ROV Competition, I worked on the design of the frame, the structural components and the motor and propeller housings, then on fabrication and assembly.","We worked with the electrical and software teams to bring the complete vehicle together."],
+ tools:"SolidWorks, structural design, design for manufacturing, technical drawings, assembly and integration"},
+{look:"flip",title:"Sun tracking system",
+ pics:[["img/sun-tracker.jpg",886,1342,"SolidWorks model of a tilting solar panel frame on a steel post"]],
+ facts:[["550 W","solar panel"],["7° to 53°","tilt range"],["6","concepts compared"]],
+ text:["A modular, single-axis tracker that carries one solar panel. I scored six concepts in a weighted Pugh matrix and chose time-based feedforward control, using a real-time clock, a stepper motor and a self-locking power screw.","Structural calculations led to galvanised steel. The full system was modelled in SolidWorks with detailed drawings, and checked under load with FEA."],
+ tools:"SolidWorks, FEA, Pugh matrix, product design specification, life cycle assessment"},
+{look:"full",title:"Parking management system, built twice",
+ pics:[["img/logic.jpg",1138,876,"First version: breadboards wired with logic chips, sensors and two lit seven-segment displays"],["img/embedded-board.jpg",888,624,"Second version: STM32 board with a screen showing six empty spaces in each of two lanes"],["img/embedded-sensors.jpg",888,756,"Second version: parking sensors wired through a breadboard to the STM32 board"]],
+ text:["I first built a parking monitor using only standard CMOS chips, with no microcontroller or programmable logic. The circuit inverts the sensor signals, adds them up, compares the totals, converts binary to BCD and drives the displays through decoders.","I then rebuilt it around an STM32F103 Blue Pill. The microcontroller took over the counting and display work, reading the sensors, controlling the system and showing the empty spaces in each lane."],
+ tools:"CMOS logic, adders, comparators, multiplexers, display decoders, STM32F103, C, sensor interfacing, motor control, simulation"},
+{look:"pair",title:"Smart garage system",
+ pics:[["img/garage-closed.jpg",902,776,"Model garage with its gate closed"],["img/garage-open.jpg",902,800,"Model garage with its gate open and a blue light on"]],
+ text:["I designed, simulated and built an Arduino security system for a garage gate. A four-digit code on the keypad unlocks the gate, and a potentiometer sets how long it stays open."],
+ tools:"Arduino, keypad interfacing, sensor calibration, prototyping"},
+{look:"pair",title:"Formula Student driver seat and heat shield",
+ pics:[["img/seat.jpg",718,796,"SolidWorks model of the driver seat"],["img/heat-shield.jpg",672,724,"SolidWorks model of the sheet metal heat shield"]],
+ text:["I designed the driver seat and heat shield as part of the chassis and ergonomics team, for safety, comfort, thermal protection and compliance with the Formula Student rules."],
+ tools:"SolidWorks surface modelling, sheet metal design, material selection, technical drawings"}
+];
+const gear=(n,r,h)=>{let d='';const s=Math.PI*2/n;for(let i=0;i<n;i++)for(const [f,k] of [[-.27,r],[-.15,r+h],[.15,r+h],[.27,r]]){const a=(i+f)*s;d+=(d?'L':'M')+(k*Math.cos(a)).toFixed(1)+' '+(k*Math.sin(a)).toFixed(1)}return d+'z'};
+document.getElementById('cog').setAttribute('d',gear(10,20,7));
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const card=j=>{
+ const pics=`<figure class="pics">${j.pics.map(([f,w,h,a])=>`<div style="flex:${(10*w/h).toFixed(2)} 1 0"><img src="${f}" width="${w}" height="${h}" alt="${esc(a)}"></div>`).join('')}</figure>`;
+ const facts=j.facts?`<div class="facts">${j.facts.map(([a,b])=>`<div><strong>${esc(a)}</strong><span>${esc(b)}</span></div>`).join('')}</div>`:'';
+ return `<article class="job ${j.look}">${pics}<div class="txt"><div><h3>${esc(j.title)}</h3>${facts}</div><div class="body">${j.text.map(t=>`<p>${esc(t)}</p>`).join('')}<p class="with"><b>Tools and skills:</b> ${esc(j.tools)}</p></div></div></article>`};
+const pairs=jobs.filter(j=>j.look==='pair');
+document.getElementById('jobs').innerHTML=jobs.filter(j=>j.look!=='pair').map(card).join('')+`<div class="two">${pairs.map(card).join('')}</div>`;
+/* Robot arm: two-link inverse kinematics, elbow up */
+const $=i=>document.getElementById(i),svg=$('arm'),B=[540,390],L1=230,L2=200,deg=180/Math.PI;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+let pos=[-285,-90],goal=[...pos],run=0;
+const pose=()=>{
+ const [x,y]=pos,d=Math.hypot(x,y),e=Math.acos(clamp((d*d-L1*L1-L2*L2)/(2*L1*L2),-1,1));
+ const a=Math.atan2(y,x)+Math.atan2(L2*Math.sin(e),L1+L2*Math.cos(e));
+ $('j1').setAttribute('transform',`translate(${B}) rotate(${a*deg})`);
+ $('j2').setAttribute('transform',`translate(${L1} 0) rotate(${-e*deg})`);
+ $('j3').setAttribute('transform',`translate(${L2} 0) rotate(${(e-a)*deg})`);
+ $('t1').textContent='Shoulder '+Math.round(((-a*deg)%360+360)%360)+'°';
+ const t=$('t2');t.textContent='Elbow '+Math.round(180-e*deg)+'°';
+ t.setAttribute('x',B[0]+L1*Math.cos(a)+48);t.setAttribute('y',B[1]+L1*Math.sin(a)-24);
+};
+const step=()=>{pos=pos.map((v,i)=>v+(goal[i]-v)*.14);pose();run=Math.hypot(goal[0]-pos[0],goal[1]-pos[1])>.4?requestAnimationFrame(step):0};
+const aim=ev=>{
+ const p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(svg.getScreenCTM().inverse());
+ let x=clamp(p.x-B[0],-420,-120),y=clamp(p.y-B[1]-86,-330,0);
+ const d=Math.hypot(x,y),k=clamp(d,150,420)/d;goal=[x*k,y*k];
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){pos=[...goal];pose()}else if(!run)run=requestAnimationFrame(step);
+};
+svg.addEventListener('pointermove',aim);svg.addEventListener('pointerdown',aim);pose();
+
+}
+</script>
+</body>
+</html>
